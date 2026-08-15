@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=220&section=header&text=Mohammad%20Sijan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineer%20%E2%80%A2%20Founder%20%E2%80%A2%20Lead%20Architect%20@%20SpritEX%20AI&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=220&section=header&text=Mohammad%20Sijan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineer%20%E2%80%A2%20Founder%20%E2%80%A2%20Lead%20Architect%20@%20Spritexai&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://sijan.pro.bd"><img src="https://img.shields.io/badge/Portfolio-sijan.pro.bd-00C9A7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://rexio.pro"><img src="https://img.shields.io/badge/Product-RexiO-2C5364?style=for-the-badge&logo=OpenAI&logoColor=white"/></a>
-<a href="https://spritexai.pro.bd"><img src="https://img.shields.io/badge/Company-SpritEX%20AI-0F2027?style=for-the-badge&logo=Vercel&logoColor=white"/></a>
+<a href="https://spritexai.pro.bd"><img src="https://img.shields.io/badge/Company-Spritexai-0F2027?style=for-the-badge&logo=Vercel&logoColor=white"/></a>
 
 <br/>
 
@@ -56,7 +56,7 @@ Open-source AI agent framework built on reasoning, memory, tool usage, and auton
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 SpritEX AI
+### 🏢 Spritexai
 The company behind my AI products, research, and infrastructure work.
 
 **[→ spritexai.pro.bd](https://spritexai.pro.bd)**
@@ -134,7 +134,7 @@ Open-source community version of RexiO, free for anyone to run and extend.
 
 <a href="https://sijan.pro.bd"><img src="https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://rexio.pro"><img src="https://img.shields.io/badge/RexiO-2C5364?style=for-the-badge&logo=OpenAI&logoColor=white"/></a>
-<a href="https://spritexai.pro.bd"><img src="https://img.shields.io/badge/SpritEX%20AI-0F2027?style=for-the-badge&logo=Vercel&logoColor=white"/></a>
+<a href="https://spritexai.pro.bd"><img src="https://img.shields.io/badge/Spritexai-0F2027?style=for-the-badge&logo=Vercel&logoColor=white"/></a>
 <a href="https://x.com/fakesijan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 <a href="https://facebook.com/fakesijan"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 <a href="https://instagram.com/seiz_1_e"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
@@ -150,3 +150,4 @@ Open-source community version of RexiO, free for anyone to run and extend.
 <i>« Building the future with AI, one product at a time. »</i>
 
 </div>
+

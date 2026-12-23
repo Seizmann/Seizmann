@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Mohammad Sijan — Founder and Lead Architect of SpritexAI, Dhaka, Bangladesh">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e14"/>
+      <stop offset="0.55" stop-color="#10131a"/>
+      <stop offset="1" stop-color="#1a120c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8703d" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e8703d"/>
+      <stop offset="1" stop-color="#ff2a1f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+
+    <!-- breathing glows -->
+    <circle cx="1060" cy="30" r="280" fill="#e8703d" opacity="0.10">
+      <animate attributeName="r" values="255;300;255" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.07;0.13;0.07" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="430" r="210" fill="#ff2a1f" opacity="0.06">
+      <animate attributeName="r" values="195;232;195" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- agent graph, right side -->
+    <g stroke="#e8703d" stroke-opacity="0.35" stroke-width="1.4">
+      <line x1="952" y1="128" x2="1052" y2="76"/>
+      <line x1="952" y1="128" x2="1078" y2="196"/>
+      <line x1="952" y1="128" x2="888" y2="238"/>
+      <line x1="952" y1="128" x2="1036" y2="300"/>
+      <line x1="1052" y1="76" x2="1078" y2="196"/>
+      <line x1="888" y1="238" x2="1036" y2="300"/>
+      <line x1="1078" y1="196" x2="1036" y2="300"/>
+    </g>
+    <g stroke="#f0b48f" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 13" fill="none" opacity="0.85">
+      <line x1="952" y1="128" x2="1052" y2="76">
+        <animate attributeName="stroke-dashoffset" values="36;0" dur="1.6s" repeatCount="indefinite"/>
+      </line>
+      <line x1="952" y1="128" x2="1078" y2="196">
+        <animate attributeName="stroke-dashoffset" values="36;0" dur="1.9s" repeatCount="indefinite"/>
+      </line>
+      <line x1="952" y1="128" x2="888" y2="238">
+        <animate attributeName="stroke-dashoffset" values="36;0" dur="2.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="952" y1="128" x2="1036" y2="300">
+        <animate attributeName="stroke-dashoffset" values="36;0" dur="1.7s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g>
+      <circle cx="952" cy="128" r="30" fill="#e8703d" opacity="0.16">
+        <animate attributeName="r" values="26;36;26" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.20;0.08;0.20" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="952" cy="128" r="11" fill="#e8703d"/>
+      <circle cx="1052" cy="76" r="7" fill="#f5f1ea">
+        <animate attributeName="r" values="7;9;7" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1078" cy="196" r="8" fill="#f0b48f">
+        <animate attributeName="r" values="8;10;8" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="888" cy="238" r="7" fill="#f5f1ea">
+        <animate attributeName="r" values="7;9;7" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1036" cy="300" r="8" fill="#ff2a1f">
+        <animate attributeName="r" values="8;10;8" dur="3s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9aa1b1">
+      <text x="1052" y="52" text-anchor="middle">reason</text>
+      <text x="1104" y="201">tools</text>
+      <text x="888" y="272" text-anchor="middle">memory</text>
+      <text x="1036" y="334" text-anchor="middle">ship</text>
+    </g>
+
+    <!-- S. logo tile -->
+    <g>
+      <rect x="72" y="72" width="132" height="132" rx="26" fill="#000000" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="98" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="108" fill="#ffffff">S</text>
+      <circle cx="178" cy="172" r="12" fill="#ff1e14">
+        <animate attributeName="r" values="12;15;12" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.72;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="240" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="6" fill="#e8703d">DHAKA · BANGLADESH</text>
+    <text x="236" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f5f1ea">Mohammad Sijan<tspan fill="#ff2a1f">.</tspan></text>
+    <text x="240" y="218" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#c9cdd6">Founder &amp; Lead Architect, SpritexAI</text>
+
+    <!-- rotating focus line -->
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#9aa1b1">
+      <text x="240" y="264">Building</text>
+      <g fill="#f0b48f" font-weight="600">
+        <text x="336" y="264" opacity="0">multi-agent systems
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.22;0.27;1" dur="16s" repeatCount="indefinite"/>
+        </text>
+        <text x="336" y="264" opacity="0">LLM orchestration layers
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.27;0.32;0.47;0.52;1" dur="16s" repeatCount="indefinite"/>
+        </text>
+        <text x="336" y="264" opacity="0">low-resource AI infrastructure
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.52;0.57;0.72;0.77;1" dur="16s" repeatCount="indefinite"/>
+        </text>
+        <text x="336" y="264" opacity="0">open source, from Bangladesh
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.77;0.82;0.96;1" dur="16s" repeatCount="indefinite"/>
+        </text>
+      </g>
+    </g>
+
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#d8dbe2">
+      <g>
+        <rect x="72" y="312" width="150" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="147" y="335" text-anchor="middle">SpritexAI · 2022</text>
+      </g>
+      <g>
+        <rect x="236" y="312" width="132" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="302" y="335" text-anchor="middle">Rust · Go · TS</text>
+      </g>
+      <g>
+        <rect x="382" y="312" width="118" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="441" y="335" text-anchor="middle">Self-hosted</text>
+      </g>
+      <g>
+        <rect x="514" y="312" width="150" height="36" rx="18" fill="#e8703d" fill-opacity="0.16" stroke="#e8703d" stroke-opacity="0.55"/>
+        <text x="589" y="335" text-anchor="middle" fill="#f0b48f">Open to collab</text>
+      </g>
+    </g>
+
+    <!-- travelling signal along the base -->
+    <rect x="0" y="398" width="1200" height="1.5" fill="url(#accent)" opacity="0.55"/>
+    <circle cy="399" r="3.5" fill="#e8703d">
+      <animate attributeName="cx" values="-20;1220" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="399" r="2.5" fill="#f5f1ea">
+      <animate attributeName="cx" values="-20;1220" dur="7s" begin="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.08;0.92;1" dur="7s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect width="1198" height="418" x="1" y="1" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>
